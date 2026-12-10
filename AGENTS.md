@@ -25,7 +25,6 @@ Cross-agent project context and handoff guide. Keep updates brief and factual so
 - `lib/utils.ts` — shared class/utility helpers
 - `public/images/curtains/` & `public/images/sofas/` — active web image assets (`next.config.mjs` sets `images: { unoptimized: true }`)
 - `next.config.mjs` — disables Next image optimization and adds `X-Content-Type-Options: nosniff` and `Referrer-Policy: strict-origin-when-cross-origin` to all routes
-- `@vercel/analytics` — declared in `package.json`; no analytics component is currently mounted in `app/layout.tsx`
 - `.client_content/` — raw client brief (`المحتويات.txt`) and source photos (`ستائر/`, `كنب/`)
 - `.template_reference/` — reference HTML/CSS/design system (`DESIGN.md`, `SKILL.md`) from the Mille furniture template used as visual inspiration; **do not confuse `.template_reference/` or `scripts/` (`crawl.py`, `process.py`) with active runtime app code**
 
