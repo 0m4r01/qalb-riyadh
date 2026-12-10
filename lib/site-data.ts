@@ -1,7 +1,7 @@
 ﻿export const BUSINESS = {
   name: 'مؤسسة قلب الرياض للستائر',
   googleTitle: 'ستائر ويفي وكنب وجلسات خارجيه مؤسسة قلب الرياض',
-  shortName: 'قلب الرياض',
+  shortName: 'مؤسسة قلب الرياض',
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL || 'https://qalb-riyadh.sa',
   tagline: 'تفصيل وتركيب الستائر والكنب والجلسات الخارجية في الرياض',
   location: 'الرياض – حي الملك فهد (أسواق العويس)',
