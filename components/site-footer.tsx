@@ -2,7 +2,7 @@
 
 import Link from 'next/link'
 import { useState, type FormEvent } from 'react'
-import { Clock, MapPin, Phone, ShieldCheck } from 'lucide-react'
+import { Clock, Mail, MapPin, Phone, ShieldCheck } from 'lucide-react'
 import {
   BUSINESS,
   CURTAIN_PRODUCTS,
@@ -259,6 +259,11 @@ export function SiteFooter() {
                 <span>
                   <bdi dir="ltr">{BUSINESS.phoneDisplay}</bdi>
                 </span>
+              </a>
+
+              <a href="mailto:qalb.riyadh@gmail.com" className="qr-foot-info-row">
+                <Mail className="mt-0.5 h-4.5 w-4.5 shrink-0 text-[#d29a8c]" />
+                <bdi dir="ltr">qalb.riyadh@gmail.com</bdi>
               </a>
 
               <a
