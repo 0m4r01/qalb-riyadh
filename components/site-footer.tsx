@@ -286,7 +286,7 @@ export function SiteFooter() {
           <span>
             © {new Date().getFullYear()} <span className="text-[#d29a8c]">{BUSINESS.name}</span> ·
             جميع الحقوق محفوظة
-            <Link  href={"https://wa.me/967775995459"} target="_blank" rel="noopener noreferrer">By Omar Al-Athwary</Link>
+            . <Link  href={"https://wa.me/967775995459"} target="_blank" rel="noopener noreferrer">By Omar Al-Athwary</Link>
           </span>
           
           <span className="flex items-center gap-3">
