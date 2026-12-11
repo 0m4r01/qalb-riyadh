@@ -179,7 +179,7 @@ export default async function ProductDetailPage({
                   className="qr-btn-primary flex-1 px-6 py-3.5 text-sm"
                 >
                   <WhatsAppIcon className="h-4 w-4" />
-                  <span>{isSofa ? 'اطلب عرض سعر عبر واتساب' : 'اطلب عبر واتساب'}</span>
+                  <span>{isSofa ? 'اطلب عرض' : 'اطلب عبر واتساب'}</span>
                 </a>
                 <Link href="/contact" className="qr-btn-outline qr-btn-outline-light px-6 py-3.5 text-sm">
                   <CalendarCheck className="h-4 w-4 text-[#9e6c55]" />
