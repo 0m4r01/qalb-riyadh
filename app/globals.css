@@ -194,6 +194,22 @@
   box-shadow: var(--qr-shadow);
 }
 
+.qr-section-light {
+  background-color: var(--qr-champagne);
+  color: var(--qr-champagne-ink);
+}
+
+.qr-eyebrow-light {
+  color: #9e6c55;
+}
+
+.qr-card-light {
+  --card: #f8f2e5;
+  --qr-line: rgba(22, 15, 10, 0.12);
+  --qr-border-hover: rgba(158, 108, 85, 0.45);
+  --qr-shadow: 0 20px 50px -30px rgba(40, 30, 15, 0.35);
+}
+
 .qr-btn-primary {
   display: inline-flex;
   align-items: center;
@@ -232,6 +248,17 @@
   border-color: var(--qr-accent);
   color: var(--qr-accent-bright);
   background: rgba(210, 154, 140, 0.06);
+}
+
+.qr-btn-outline-light {
+  color: var(--qr-champagne-ink);
+  border-color: rgba(22, 15, 10, 0.24);
+}
+
+.qr-btn-outline-light:hover {
+  border-color: #9e6c55;
+  color: #703428;
+  background: rgba(158, 108, 85, 0.08);
 }
 
 /* ---------- Template Reference Chrome: Topbar & Header ---------- */

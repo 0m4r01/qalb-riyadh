@@ -28,20 +28,20 @@ export default function FaqPage() {
   ])
 
   return (
-    <div className="py-12 lg:py-16">
+    <div className="qr-section-light py-12 lg:py-16">
       <JsonLd data={[breadcrumbSchema, getFaqSchema(FAQ_ITEMS)]} />
       <div className="qr-container">
         <div className="mx-auto mb-12 max-w-3xl text-center">
-          <span className="qr-eyebrow">دليل العميل</span>
-          <h1 className="mt-2.5 text-3xl font-semibold text-[#f3ecdd] sm:text-5xl">
+          <span className="qr-eyebrow qr-eyebrow-light">دليل العميل</span>
+          <h1 className="mt-2.5 text-3xl font-semibold text-[#0e1110] sm:text-5xl">
             الأسئلة الشائعة والشروط والضمان
           </h1>
-          <p className="mt-4 text-sm leading-relaxed text-[#cabfa6] sm:text-base">
+          <p className="mt-4 text-sm leading-relaxed text-[#5a4d3a] sm:text-base">
             كل ما تحتاج معرفته حول خدمات {BUSINESS.name}، مواعيد التنفيذ، والضمان.
           </p>
         </div>
 
-        <FaqAccordion items={FAQ_ITEMS} />
+        <FaqAccordion items={FAQ_ITEMS} tone="light" />
 
         <div className="mt-14 grid gap-6 md:grid-cols-2">
           <div className="rounded-xl border border-white/12 bg-[#20160e] p-6">

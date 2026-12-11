@@ -105,14 +105,14 @@ export default function HomePage() {
       </section>
 
       {/* Free Services Architectural Hairline Grid */}
-      <section className="py-10 sm:py-14 lg:py-22">
+      <section className="qr-section-light py-10 sm:py-14 lg:py-22">
         <div className="qr-container">
           <div className="mx-auto mb-8 max-w-2xl text-center sm:mb-12">
-            <span className="qr-eyebrow">خدماتنا المتكاملة</span>
-            <h2 className="mt-2 text-2xl font-semibold text-[#f3ecdd] sm:text-4xl">
+            <span className="qr-eyebrow qr-eyebrow-light">خدماتنا المتكاملة</span>
+            <h2 className="mt-2 text-2xl font-semibold text-[#0e1110] sm:text-4xl">
               خدماتنا في قلب الرياض
             </h2>
-            <p className="mt-3 text-sm text-[#a99c84] sm:text-base">
+            <p className="mt-3 text-sm text-[#5a4d3a] sm:text-base">
               تجربة مريحة من لحظة اختيار العينات في منزلك وحتى الكوي بالبخار بعد التركيب دون أي
               رسوم إضافية. اضغط على أي خدمة لعرض تفاصيلها.
             </p>
@@ -201,20 +201,20 @@ export default function HomePage() {
       </section>
 
       {/* Sofas & Majlis Showcase Section (Alternating #160f0a surface) */}
-      <section className="py-16 lg:py-22">
+      <section className="qr-section-light py-16 lg:py-22">
         <div className="qr-container">
           <div className="mb-12 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
             <div>
-              <span className="qr-eyebrow">قسم الكنب والمجالس</span>
-              <h2 className="mt-2 text-3xl font-semibold text-[#f3ecdd] sm:text-4xl">
+              <span className="qr-eyebrow qr-eyebrow-light">قسم الكنب والمجالس</span>
+              <h2 className="mt-2 text-3xl font-semibold text-[#0e1110] sm:text-4xl">
                 تفصيل الكنب والمجالس المتناسقة مع الستائر
               </h2>
-              <p className="mt-2 max-w-2xl text-sm text-[#a99c84] sm:text-base">
+              <p className="mt-2 max-w-2xl text-sm text-[#5a4d3a] sm:text-base">
                 نماذج متكاملة لتفصيل الكنب والمجالس بمقاسات غرفتك وألوان تتناغم مع ستائر منزلك في
                 الرياض.
               </p>
             </div>
-            <Link href="/products#sofas" className="qr-btn-outline px-5 py-2.5 text-sm">
+            <Link href="/products#sofas" className="qr-btn-outline qr-btn-outline-light px-5 py-2.5 text-sm">
               <span>تصفح قسم الكنب</span>
               <ArrowLeft className="h-4 w-4" />
             </Link>
@@ -224,7 +224,7 @@ export default function HomePage() {
             {SOFA_PRODUCTS.map((sofa) => (
               <article
                 key={sofa.id}
-                className="group qr-card-surface flex flex-col overflow-hidden rounded-xl"
+                className="group qr-card-surface qr-card-light flex flex-col overflow-hidden rounded-xl"
               >
                 <Link href={`/products/${sofa.slug}`} className="qr-media-frame block aspect-[4/3]">
                   <img
@@ -238,23 +238,23 @@ export default function HomePage() {
                 <div className="flex flex-1 flex-col justify-between p-5">
                   <div>
                     <div className="flex items-baseline justify-between gap-2">
-                      <span className="text-xs font-semibold text-[#d29a8c]">{sofa.category}</span>
+                      <span className="text-xs font-semibold text-[#9e6c55]">{sofa.category}</span>
                     </div>
-                    <h3 className="mt-1 text-lg font-semibold text-[#f3ecdd]">
+                    <h3 className="mt-1 text-lg font-semibold text-[#0e1110]">
                       <Link
                         href={`/products/${sofa.slug}`}
-                        className="transition-colors hover:text-[#e6b6a8]"
+                        className="transition-colors hover:text-[#703428]"
                       >
                         {sofa.name}
                       </Link>
                     </h3>
-                    <p className="mt-2 text-sm leading-relaxed text-[#a99c84]">{sofa.shortDesc}</p>
+                    <p className="mt-2 text-sm leading-relaxed text-[#5a4d3a]">{sofa.shortDesc}</p>
                   </div>
 
-                  <div className="mt-5 flex items-center justify-between gap-3 border-t border-white/10 pt-4">
+                  <div className="mt-5 flex items-center justify-between gap-3 border-t border-black/10 pt-4">
                     <Link
                       href={`/products/${sofa.slug}`}
-                      className="inline-flex items-center gap-1.5 text-xs font-medium text-[#cabfa6] transition-colors hover:text-[#e6b6a8]"
+                      className="inline-flex items-center gap-1.5 text-xs font-medium text-[#5a4d3a] transition-colors hover:text-[#703428]"
                     >
                       <span>التفاصيل والمواصفات</span>
                       <ArrowLeft className="h-3.5 w-3.5" />
@@ -347,7 +347,7 @@ export default function HomePage() {
             {[
               {
                 title: 'حجز الموعد',
-                desc: 'تواصل معنا عبر واتساب أو الهاتف 0506449226 وأرسل موقعك في الرياض.',
+                desc: 'تواصل معنا عبر واتساب أو اتصل على 050 644 9226 أو 053 273 9462 وأرسل موقعك في الرياض.',
               },
               {
                 title: 'المقاسات والعينات مجاناً',
@@ -394,16 +394,16 @@ export default function HomePage() {
       </section>
 
       {/* FAQ Section */}
-      <section className="bg-[#221710] py-16 lg:py-22">
+      <section className="qr-section-light py-16 lg:py-22">
         <div className="qr-container">
           <div className="mx-auto mb-10 max-w-2xl text-center">
-            <span className="qr-eyebrow">كل ما تحتاج معرفته</span>
-            <h2 className="mt-2 text-3xl font-semibold text-[#f3ecdd] sm:text-4xl">
+            <span className="qr-eyebrow qr-eyebrow-light">كل ما تحتاج معرفته</span>
+            <h2 className="mt-2 text-3xl font-semibold text-[#0e1110] sm:text-4xl">
               الأسئلة الشائعة
             </h2>
           </div>
 
-          <FaqAccordion items={FAQ_ITEMS} />
+          <FaqAccordion items={FAQ_ITEMS} tone="light" />
         </div>
       </section>
 

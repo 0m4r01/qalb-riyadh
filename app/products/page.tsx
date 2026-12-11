@@ -53,8 +53,16 @@ export default function ProductsPage() {
     <div>
       <JsonLd data={[breadcrumbSchema, collectionSchema]} />
       {/* Page Header */}
-      <section className="border-b border-white/10 py-14 lg:py-18">
-        <div className="qr-container text-center">
+      <section className="relative isolate overflow-hidden border-b border-white/10 py-14 lg:py-18">
+        <div className="absolute inset-0 z-0" aria-hidden="true">
+          <img
+            src="/images/curtains/hero-living-wave.webp"
+            alt=""
+            className="h-full w-full object-cover opacity-60"
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#160f0a]/65 via-[#160f0a]/80 to-[#160f0a]/95" />
+        </div>
+        <div className="qr-container relative z-10 text-center">
           <span className="qr-eyebrow">تشكيلة {BUSINESS.name}</span>
           <h1 className="mt-2.5 text-3xl font-semibold text-[#f3ecdd] sm:text-5xl">
             الستائر والأنظمة الذكية والكنب
@@ -80,16 +88,16 @@ export default function ProductsPage() {
       </section>
 
       {/* Curtains Products */}
-      <section id="curtains" className="py-14 lg:py-18">
+      <section id="curtains" className="qr-section-light py-14 lg:py-18">
         <div className="qr-container">
           <div className="mb-10 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
             <div>
-              <span className="qr-eyebrow">تفصيل حسب المقاس</span>
-              <h2 className="mt-1.5 text-2xl font-semibold text-[#f3ecdd] sm:text-3xl">
+              <span className="qr-eyebrow qr-eyebrow-light">تفصيل حسب المقاس</span>
+              <h2 className="mt-1.5 text-2xl font-semibold text-[#0e1110] sm:text-3xl">
                 أنظمة الستائر
               </h2>
             </div>
-            <span className="text-xs text-[#a99c84]">
+            <span className="text-xs text-[#5a4d3a]">
               تشمل المقاسات والعينات والتركيب والكوي بالبخار مجاناً
             </span>
           </div>

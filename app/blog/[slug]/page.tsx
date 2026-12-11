@@ -74,29 +74,29 @@ export default async function BlogArticlePage({
         </nav>
       </div>
 
-      <div className="py-10 lg:py-14">
+      <div className="qr-section-light py-10 lg:py-14">
         <article className="qr-container">
           <header className="mx-auto max-w-4xl text-center">
-            <span className="qr-eyebrow">{article.category}</span>
-            <h1 className="mt-3 text-3xl font-semibold leading-tight text-[#f3ecdd] sm:text-5xl">
+            <span className="qr-eyebrow qr-eyebrow-light">{article.category}</span>
+            <h1 className="mt-3 text-3xl font-semibold leading-tight text-[#0e1110] sm:text-5xl">
               {article.title}
             </h1>
-            <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-[#cabfa6]">
+            <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-[#5a4d3a]">
               {article.excerpt}
             </p>
-            <div className="mt-5 flex flex-wrap items-center justify-center gap-4 text-xs text-[#a99c84]">
+            <div className="mt-5 flex flex-wrap items-center justify-center gap-4 text-xs text-[#6a5d48]">
               <span className="flex items-center gap-1.5">
-                <CalendarDays className="h-4 w-4 text-[#d29a8c]" />
+                <CalendarDays className="h-4 w-4 text-[#9e6c55]" />
                 <time dateTime={article.publishedAt}>7 ديسمبر 2026</time>
               </span>
               <span className="flex items-center gap-1.5">
-                <Clock3 className="h-4 w-4 text-[#d29a8c]" />
+                <Clock3 className="h-4 w-4 text-[#9e6c55]" />
                 وقت القراءة: {article.readTime}
               </span>
             </div>
           </header>
 
-          <div className="mx-auto mt-9 max-w-5xl overflow-hidden rounded-xl border border-white/12">
+          <div className="mx-auto mt-9 max-w-5xl overflow-hidden rounded-xl border border-black/12">
             <img
               src={article.image}
               alt={article.title}
@@ -107,10 +107,10 @@ export default async function BlogArticlePage({
           <div className="mx-auto mt-10 max-w-3xl">
             {article.sections.map((section) => (
               <section key={section.heading} className="mt-9 first:mt-0">
-                <h2 className="text-2xl font-semibold text-[#dcc7a0]">{section.heading}</h2>
+                <h2 className="text-2xl font-semibold text-[#703428]">{section.heading}</h2>
                 <div className="mt-3 space-y-4">
                   {section.paragraphs.map((paragraph) => (
-                    <p key={paragraph} className="text-base leading-8 text-[#cabfa6]">
+                    <p key={paragraph} className="text-base leading-8 text-[#5a4d3a]">
                       {paragraph}
                     </p>
                   ))}
@@ -146,8 +146,8 @@ export default async function BlogArticlePage({
           </div>
 
           {related.length > 0 && (
-            <section className="mx-auto mt-16 max-w-5xl border-t border-white/10 pt-10">
-              <h2 className="mb-6 text-2xl font-semibold text-[#f3ecdd]">مقالات قد تهمك</h2>
+            <section className="mx-auto mt-16 max-w-5xl border-t border-black/10 pt-10">
+              <h2 className="mb-6 text-2xl font-semibold text-[#0e1110]">مقالات قد تهمك</h2>
               <div className="grid gap-5 sm:grid-cols-2">
                 {related.map((item) => (
                   <Link

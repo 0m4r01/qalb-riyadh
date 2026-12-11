@@ -9,7 +9,7 @@ import { WhatsAppIcon } from '@/components/whatsapp-icon'
 export const metadata: Metadata = {
   title: 'تواصل معنا واحجز موعد قياس',
   description:
-    'تواصل مع مؤسسة قلب الرياض للستائر — حي الملك فهد أسواق العويس، الرياض 12274، هاتف وواتساب 0506449226. نخدم جميع أحياء الرياض يومياً من 9 صباحاً حتى 11 مساءً.',
+    'تواصل مع مؤسسة قلب الرياض للستائر — حي الملك فهد أسواق العويس، الرياض 12274، هاتف وواتساب 050 644 9226 أو 053 273 9462. نخدم جميع أحياء الرياض يومياً من 9 صباحاً حتى 11 مساءً.',
   alternates: {
     canonical: '/contact',
   },
@@ -38,15 +38,15 @@ export default function ContactPage() {
   }
 
   return (
-    <div className="py-12 lg:py-16">
+    <div className="qr-section-light py-12 lg:py-16">
       <JsonLd data={[breadcrumbSchema, contactSchema]} />
       <div className="qr-container">
         <div className="mx-auto mb-12 max-w-3xl text-center">
-          <span className="qr-eyebrow">خدمة جميع أحياء الرياض</span>
-          <h1 className="mt-2.5 text-3xl font-semibold text-[#f3ecdd] sm:text-5xl">
+          <span className="qr-eyebrow qr-eyebrow-light">خدمة جميع أحياء الرياض</span>
+          <h1 className="mt-2.5 text-3xl font-semibold text-[#0e1110] sm:text-5xl">
             تواصل معنا واحجز موعد القياس المجاني
           </h1>
-          <p className="mt-4 text-sm leading-relaxed text-[#cabfa6] sm:text-base">
+          <p className="mt-4 text-sm leading-relaxed text-[#5a4d3a] sm:text-base">
             يمكنك زيارتنا في {BUSINESS.location} أو حجز موعد زيارة منزلية مجانية لأخذ المقاسات
             وتوصيل العينات أينما كنت في الرياض.
           </p>
@@ -84,10 +84,19 @@ export default function ContactPage() {
                   <h2 className="text-base font-semibold text-[#dcc7a0]">الهاتف والواتساب</h2>
                   <a
                     href={BUSINESS.telHref}
-                    className="mt-1 inline-block text-lg font-semibold text-[#f3ecdd] hover:text-[#e6b6a8]"
+                    className="mt-1 block w-fit text-lg font-semibold text-[#f3ecdd] hover:text-[#e6b6a8]"
                     dir="ltr"
+                    aria-label={`الرقم الرئيسي ${BUSINESS.phoneDisplay}`}
                   >
                     {BUSINESS.phoneDisplay}
+                  </a>
+                  <a
+                    href={BUSINESS.secondaryTelHref}
+                    className="mt-1 block w-fit text-base font-medium text-[#cabfa6] hover:text-[#e6b6a8]"
+                    dir="ltr"
+                    aria-label={`رقم إضافي ${BUSINESS.secondaryPhoneDisplay}`}
+                  >
+                    {BUSINESS.secondaryPhoneDisplay}
                   </a>
                   <div className="mt-2.5 flex flex-wrap gap-2">
                     <a
@@ -103,7 +112,7 @@ export default function ContactPage() {
                       href={BUSINESS.tiktokUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="qr-btn-outline px-4 py-2 text-xs"
+                      className="qr-btn-outline qr-btn-outline-light px-4 py-2 text-xs"
                     >
                       حساب تيك توك
                     </a>

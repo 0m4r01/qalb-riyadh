@@ -260,6 +260,12 @@ export function SiteFooter() {
                   <bdi dir="ltr">{BUSINESS.phoneDisplay}</bdi>
                 </span>
               </a>
+              <a href={BUSINESS.secondaryTelHref} className="qr-foot-info-row">
+                <Phone className="mt-0.5 h-4.5 w-4.5 shrink-0 text-[#d29a8c]" />
+                <span>
+                  <bdi dir="ltr">{BUSINESS.secondaryPhoneDisplay}</bdi>
+                </span>
+              </a>
 
               <a href="mailto:qalb.riyadh@gmail.com" className="qr-foot-info-row">
                 <Mail className="mt-0.5 h-4.5 w-4.5 shrink-0 text-[#d29a8c]" />

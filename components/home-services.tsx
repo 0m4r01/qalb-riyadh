@@ -143,7 +143,7 @@ export function HomeServices({ services }: { services: FreeServiceItem[] }) {
           type="button"
           aria-label="الخدمة السابقة"
           onClick={showPrevious}
-          className="grid h-10 w-10 shrink-0 place-items-center rounded-full border border-white/15 text-[#cabfa6] transition-colors hover:border-[#d29a8c] hover:text-[#e6b6a8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#d29a8c]"
+          className="grid h-10 w-10 shrink-0 place-items-center rounded-full border border-[#703428] bg-[#703428] text-[#f3ecdd] shadow-sm transition-colors hover:border-[#5a2920] hover:bg-[#5a2920] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#703428]"
         >
           <ChevronRight className="h-5 w-5" />
         </button>
@@ -163,7 +163,7 @@ export function HomeServices({ services }: { services: FreeServiceItem[] }) {
               }}
               className="grid h-8 w-4 place-items-center"
             >
-              <span className={`h-1 rounded-full transition-all ${index === activeIndex ? 'w-4 bg-[#d29a8c]' : 'w-1 bg-white/25'}`} />
+              <span className={`h-1 rounded-full transition-all ${index === activeIndex ? 'w-4 bg-[#703428]' : 'w-1 bg-[#9e8d73]'}`} />
             </button>
           ))}
         </div>
@@ -171,7 +171,7 @@ export function HomeServices({ services }: { services: FreeServiceItem[] }) {
           type="button"
           aria-label="الخدمة التالية"
           onClick={showNext}
-          className="grid h-10 w-10 shrink-0 place-items-center rounded-full border border-white/15 text-[#cabfa6] transition-colors hover:border-[#d29a8c] hover:text-[#e6b6a8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#d29a8c]"
+          className="grid h-10 w-10 shrink-0 place-items-center rounded-full border border-[#703428] bg-[#703428] text-[#f3ecdd] shadow-sm transition-colors hover:border-[#5a2920] hover:bg-[#5a2920] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#703428]"
         >
           <ChevronLeft className="h-5 w-5" />
         </button>
@@ -182,7 +182,8 @@ export function HomeServices({ services }: { services: FreeServiceItem[] }) {
           type="button"
           aria-label="الخدمة السابقة"
           onClick={showPrevious}
-          className="grid h-10 w-10 shrink-0 place-items-center rounded-full border border-white/15 text-[#cabfa6] transition-colors hover:border-[#d29a8c] hover:text-[#e6b6a8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#d29a8c]"
+          // className="grid h-10 w-10 shrink-0 place-items-center rounded-full border border-white/15 text-[#cabfa6] transition-colors hover:border-[#d29a8c] hover:text-[#e6b6a8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#d29a8c]"
+          className="grid h-10 w-10 shrink-0 place-items-center rounded-full border border-[#703428] bg-[#703428] text-[#f3ecdd] shadow-sm transition-colors hover:border-[#5a2920] hover:bg-[#5a2920] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#703428]"
         >
           <ChevronRight className="h-5 w-5" />
         </button>
@@ -198,11 +199,11 @@ export function HomeServices({ services }: { services: FreeServiceItem[] }) {
                 setDirection(index >= activeIndex ? 'next' : 'previous')
                 setActiveIndex(index)
               }}
-              className="grid h-10 w-6 shrink-0 place-items-center focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-[#d29a8c]"
+              className="grid h-10 w-6 shrink-0 place-items-center focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-[#703428]"
             >
               <span
                 className={`h-1.5 rounded-full transition-all duration-300 motion-reduce:transition-none ${
-                  index === activeIndex ? 'w-5 bg-[#d29a8c]' : 'w-1.5 bg-white/25'
+                  index === activeIndex ? 'w-5 bg-[#703428]' : 'w-1.5 bg-[#9e8d73]'
                 }`}
               />
             </button>
@@ -213,7 +214,7 @@ export function HomeServices({ services }: { services: FreeServiceItem[] }) {
           type="button"
           aria-label="الخدمة التالية"
           onClick={showNext}
-          className="grid h-10 w-10 shrink-0 place-items-center rounded-full border border-white/15 text-[#cabfa6] transition-colors hover:border-[#d29a8c] hover:text-[#e6b6a8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#d29a8c]"
+          className="grid h-10 w-10 shrink-0 place-items-center rounded-full border border-[#703428] bg-[#703428] text-[#f3ecdd] shadow-sm transition-colors hover:border-[#5a2920] hover:bg-[#5a2920] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#703428]"
         >
           <ChevronLeft className="h-5 w-5" />
         </button>

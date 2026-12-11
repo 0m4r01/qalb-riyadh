@@ -70,9 +70,9 @@ export default function AboutPage() {
           <img
             src="/images/sofas/majlis-double-height.webp"
             alt={`معرض وتنفيذ ${BUSINESS.name} للستائر والكنب في الرياض`}
-            className="h-full w-full object-cover opacity-25"
+            className="h-full w-full object-cover opacity-190"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-[#160f0a]/80 via-[#160f0a]/85 to-[#160f0a]" />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#160f0a]/65 via-[#160f0a]/75 to-[#160f0a]/95" />
         </div>
 
         <div className="qr-container relative z-10 max-w-3xl">
@@ -110,7 +110,7 @@ export default function AboutPage() {
       </section>
 
       {/* Story Section */}
-      <section className="py-16 lg:py-24">
+      <section className="qr-section-light py-16 lg:py-24">
         <div className="qr-container grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
           <div className="aspect-[4/3] overflow-hidden rounded-xl border border-white/12 shadow-[0_30px_80px_-30px_rgba(0,0,0,0.75)]">
             <img
@@ -121,23 +121,23 @@ export default function AboutPage() {
           </div>
 
           <div className="space-y-5">
-            <span className="qr-eyebrow">قصتنا ومنهج عملنا</span>
-            <h2 className="text-3xl font-semibold leading-snug text-[#f3ecdd] sm:text-4xl">
+            <span className="qr-eyebrow qr-eyebrow-light">قصتنا ومنهج عملنا</span>
+            <h2 className="text-3xl font-semibold leading-snug text-[#0e1110] sm:text-4xl">
               من أسواق العويس إلى جميع أحياء الرياض
             </h2>
-            <p className="text-base leading-relaxed text-[#cabfa6]">
+            <p className="text-base leading-relaxed text-[#5a4d3a]">
               انطلقنا من مقرنا في <strong>أسواق العويس بحي الملك فهد</strong> في الرياض لنقدم تجربة
               تفصيل مريحة وواضحة بعيداً عن التخمين أو المفاجآت. سواء كنت تجهز صالة معيشة، غرفة
               نوم، مجلس ضيوف، أو جلسة خارجية، يزورك فريقنا المختص ومعه كتالوج الأقمشة والدرجات
               لتعاينها تحت إضاءة منزلك الحقيقية.
             </p>
-            <p className="text-base leading-relaxed text-[#cabfa6]">
+            <p className="text-base leading-relaxed text-[#5a4d3a]">
               نلتزم بمواصفات تنفيذ ثابتة: وفرة قماش 3.50 لستائر الويفي، مجرى ألمنيوم مبطن لحركة
               صامتة، تركيب من السقف إلى الأرض مع ترك 2 سم عن الأرضية، ثم الكوي بالبخار والتدبيس
               مجاناً بعد التركيب مع خيار الدفع عند الاستلام.
             </p>
             <div className="flex flex-wrap gap-3 pt-2">
-              <Link href="/products" className="qr-btn-outline px-5 py-3 text-sm">
+              <Link href="/products" className="qr-btn-outline qr-btn-outline-light px-5 py-3 text-sm">
                 <span>استكشف الستائر والكنب</span>
                 <ArrowLeft className="h-4 w-4" />
               </Link>
@@ -190,12 +190,12 @@ export default function AboutPage() {
       </section>
 
       {/* Showroom Details, Hours & Amenities (from Google Business Profile / Apify) */}
-      <section className="py-16 lg:py-22">
+      <section className="qr-section-light py-16 lg:py-22">
         <div className="qr-container">
           <div className="mb-10 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
             <div>
-              <span className="qr-eyebrow">معلومات المعرض والخدمة</span>
-              <h2 className="mt-2 text-3xl font-semibold text-[#f3ecdd] sm:text-4xl">
+              <span className="qr-eyebrow qr-eyebrow-light">معلومات المعرض والخدمة</span>
+              <h2 className="mt-2 text-3xl font-semibold text-[#0e1110] sm:text-4xl">
                 زيارتنا في أسواق العويس وساعات العمل
               </h2>
             </div>
@@ -203,43 +203,53 @@ export default function AboutPage() {
               href={BUSINESS.googleMapsProfileUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="qr-btn-outline px-5 py-2.5 text-xs sm:text-sm"
+              className="qr-btn-outline qr-btn-outline-light px-5 py-2.5 text-xs sm:text-sm"
             >
-              <MapPin className="h-4 w-4 text-[#d29a8c]" />
+              <MapPin className="h-4 w-4 text-[#9e6c55]" />
               <span>ملفنا على خرائط Google</span>
             </a>
           </div>
 
           <div className="grid gap-6 lg:grid-cols-12">
-            <div className="space-y-6 rounded-xl border border-white/12 bg-[#20160e] p-6 lg:col-span-5">
+            <div className="space-y-6 rounded-xl border border-black/10 bg-[#f8f2e5] p-6 lg:col-span-5">
               <div className="flex items-start gap-3">
-                <Clock className="mt-1 h-5 w-5 shrink-0 text-[#d29a8c]" />
+                <Clock className="mt-1 h-5 w-5 shrink-0 text-[#9e6c55]" />
                 <div className="w-full">
-                  <h3 className="text-lg font-semibold text-[#dcc7a0]">ساعات العمل الرسمية</h3>
-                  <div className="mt-3 divide-y divide-white/10 text-sm">
+                  <h3 className="text-lg font-semibold text-[#703428]">ساعات العمل الرسمية</h3>
+                  <div className="mt-3 divide-y divide-black/10 text-sm">
                     {OPENING_HOURS.map((slot) => (
                       <div key={slot.day} className="flex justify-between gap-4 py-2.5">
-                        <span className="font-medium text-[#f3ecdd]">{slot.day}</span>
-                        <span className="text-[#cabfa6]">{slot.hours}</span>
+                        <span className="font-medium text-[#0e1110]">{slot.day}</span>
+                        <span className="text-[#5a4d3a]">{slot.hours}</span>
                       </div>
                     ))}
                   </div>
                 </div>
               </div>
 
-              <div className="border-t border-white/10 pt-5 text-sm text-[#cabfa6]">
+              <div className="border-t border-black/10 pt-5 text-sm text-[#5a4d3a]">
                 <div className="flex items-start gap-3">
-                  <MapPin className="mt-1 h-5 w-5 shrink-0 text-[#d29a8c]" />
+                  <MapPin className="mt-1 h-5 w-5 shrink-0 text-[#9e6c55]" />
                   <div>
-                    <p className="font-semibold text-[#f3ecdd]">{BUSINESS.googleTitle}</p>
-                    <p className="mt-1 text-xs text-[#a99c84]">{BUSINESS.streetAddress}</p>
-                    <p className="mt-0.5 text-xs text-[#8d8068]">Plus Code: {BUSINESS.plusCode}</p>
+                    <p className="font-semibold text-[#0e1110]">{BUSINESS.googleTitle}</p>
+                    <p className="mt-1 text-xs text-[#5a4d3a]">{BUSINESS.streetAddress}</p>
+                    <p className="mt-0.5 text-xs text-[#6a5d48]">Plus Code: {BUSINESS.plusCode}</p>
                   </div>
                 </div>
                 <div className="mt-4 flex flex-wrap gap-3">
-                  <a href={BUSINESS.telHref} className="qr-btn-outline px-4 py-2 text-xs">
-                    <Phone className="h-3.5 w-3.5 text-[#d29a8c]" />
+                  <a
+                    href={BUSINESS.telHref}
+                    className="qr-btn-outline qr-btn-outline-light px-4 py-2 text-xs"
+                  >
+                    <Phone className="h-3.5 w-3.5 text-[#9e6c55]" />
                     <bdi dir="ltr">{BUSINESS.phoneDisplay}</bdi>
+                  </a>
+                  <a
+                    href={BUSINESS.secondaryTelHref}
+                    className="qr-btn-outline qr-btn-outline-light px-4 py-2 text-xs"
+                  >
+                    <Phone className="h-3.5 w-3.5 text-[#9e6c55]" />
+                    <bdi dir="ltr">{BUSINESS.secondaryPhoneDisplay}</bdi>
                   </a>
                   <a
                     href={buildWhatsAppUrl()}
@@ -258,16 +268,16 @@ export default function AboutPage() {
               {STORE_FEATURES.map((group) => (
                 <div
                   key={group.title}
-                  className="rounded-xl border border-white/12 bg-[#20160e] p-5"
+                  className="rounded-xl border border-black/10 bg-[#f8f2e5] p-5"
                 >
-                  <div className="mb-3 flex items-center gap-2 text-[#dcc7a0]">
-                    <ShieldCheck className="h-4 w-4 text-[#d29a8c]" />
+                  <div className="mb-3 flex items-center gap-2 text-[#703428]">
+                    <ShieldCheck className="h-4 w-4 text-[#9e6c55]" />
                     <h3 className="text-base font-semibold">{group.title}</h3>
                   </div>
-                  <ul className="space-y-2.5 text-xs leading-relaxed text-[#cabfa6]">
+                  <ul className="space-y-2.5 text-xs leading-relaxed text-[#5a4d3a]">
                     {group.items.map((item) => (
                       <li key={item} className="flex items-start gap-2">
-                        <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#d29a8c]" />
+                        <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#9e6c55]" />
                         <span>{item}</span>
                       </li>
                     ))}

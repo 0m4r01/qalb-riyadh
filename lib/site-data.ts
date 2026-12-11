@@ -18,9 +18,11 @@
   googleMapsProfileUrl:
     'https://www.google.com/maps/search/?api=1&query=%D8%B3%D8%AA%D8%A7%D8%A6%D8%B1%20%D9%88%D9%8A%D9%81%D9%8A%20%D9%88%D9%83%D9%86%D8%A8%20%D9%88%D8%AC%D9%84%D8%B3%D8%A7%D8%AA%20%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D9%85%D8%A4%D8%B3%D8%B3%D8%A9%20%D9%82%D9%84%D8%A8%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6&query_place_id=ChIJD--ogFcdLz4RofNf1ElWhoU',
   coverage: 'نخدم جميع أحياء الرياض (الشمال، الشرق، الغرب، الجنوب، والوسط)',
-  phoneDisplay: '0506449226',
+  phoneDisplay: '050 644 9226',
   phoneIntl: '966506449226',
   telHref: 'tel:+966506449226',
+  secondaryPhoneDisplay: '053 273 9462',
+  secondaryTelHref: 'tel:+966532739462',
   tiktokUrl: 'https://www.tiktok.com/@qalbalriyadh?_r=1&_t=ZS-9C0gHW9LLRE',
   openingHoursSummary: 'السبت – الأربعاء والأحد: 9:00 ص – 11:00 م · الخميس: 9:30 ص – 11:00 م · الجمعة: 1:00 م – 11:00 م',
   leadTime: '3 إلى 5 أيام عمل',
@@ -684,7 +686,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: 'كيف يمكنني حجز موعد لأخذ المقاسات؟',
     answer:
-      'عبر الطلب المباشر من المتجر، أو التواصل معنا عبر الواتساب أو الاتصال على الرقم 0506449226 وإرسال الموقع والوقت المناسب لك.',
+      'عبر الطلب المباشر من المتجر، أو التواصل معنا عبر الواتساب أو الاتصال على 050 644 9226 أو 053 273 9462 وإرسال الموقع والوقت المناسب لك.',
   },
 ]
 

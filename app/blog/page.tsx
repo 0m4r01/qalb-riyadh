@@ -27,15 +27,15 @@ export default function BlogPage() {
   ])
 
   return (
-    <div className="py-12 lg:py-16">
+    <div className="qr-section-light py-12 lg:py-16">
       <JsonLd data={breadcrumbSchema} />
       <div className="qr-container">
         <div className="mx-auto mb-12 max-w-3xl text-center">
-          <span className="qr-eyebrow">دليل الاختيار والتصميم</span>
-          <h1 className="mt-2.5 text-3xl font-semibold text-[#f3ecdd] sm:text-5xl">
+          <span className="qr-eyebrow qr-eyebrow-light">دليل الاختيار والتصميم</span>
+          <h1 className="mt-2.5 text-3xl font-semibold text-[#0e1110] sm:text-5xl">
             مدونة الستائر والديكور
           </h1>
-          <p className="mt-4 text-sm leading-relaxed text-[#cabfa6] sm:text-base">
+          <p className="mt-4 text-sm leading-relaxed text-[#5a4d3a] sm:text-base">
             أفكار ونصائح عملية تساعدك على اختيار الستائر المناسبة لمساحتك ونمط حياتك.
           </p>
         </div>

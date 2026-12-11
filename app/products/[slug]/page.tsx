@@ -118,7 +118,7 @@ export default async function ProductDetailPage({
         </nav>
       </div>
 
-      <div className="py-10 lg:py-14">
+      <div className="qr-section-light py-10 lg:py-14">
         <div className="qr-container">
           <div className="grid gap-10 lg:grid-cols-12 lg:gap-12">
             <div className="lg:col-span-6">
@@ -129,27 +129,27 @@ export default async function ProductDetailPage({
               <div>
                 <div className="flex flex-wrap items-center gap-3">
                   {'category' in product && isSofa && (
-                    <span className="rounded-full border border-[rgba(241,233,218,0.2)] px-3 py-0.5 text-[11px] font-medium text-[#dcc7a0]">
+                    <span className="rounded-full border border-black/15 px-3 py-0.5 text-[11px] font-medium text-[#703428]">
                       {product.category}
                     </span>
                   )}
                 </div>
-                <h1 className="mt-3 text-3xl font-semibold leading-tight text-[#f3ecdd] sm:text-4xl">
+                <h1 className="mt-3 text-3xl font-semibold leading-tight text-[#0e1110] sm:text-4xl">
                   {product.name}
                 </h1>
-                <p className="mt-4 text-base leading-relaxed text-[#cabfa6]">
+                <p className="mt-4 text-base leading-relaxed text-[#5a4d3a]">
                   {product.description}
                 </p>
               </div>
 
               <div>
-                <h2 className="mb-3 text-lg font-semibold text-[#f3ecdd]">
+                <h2 className="mb-3 text-lg font-semibold text-[#0e1110]">
                   {isSofa ? 'خيارات التفصيل والتخصيص' : 'الخيارات المتاحة'}
                 </h2>
                 <ul className="space-y-2.5">
                   {product.options.map((opt) => (
-                    <li key={opt} className="flex items-start gap-2.5 text-sm text-[#cabfa6]">
-                      <Check className="mt-1 h-4 w-4 shrink-0 text-[#d29a8c]" />
+                    <li key={opt} className="flex items-start gap-2.5 text-sm text-[#5a4d3a]">
+                      <Check className="mt-1 h-4 w-4 shrink-0 text-[#9e6c55]" />
                       <span>{opt}</span>
                     </li>
                   ))}
@@ -157,15 +157,15 @@ export default async function ProductDetailPage({
               </div>
 
               <div>
-                <h2 className="mb-3 text-lg font-semibold text-[#f3ecdd]">المواصفات التفصيلية</h2>
-                <div className="divide-y divide-white/10 border-y border-white/12">
+                <h2 className="mb-3 text-lg font-semibold text-[#0e1110]">المواصفات التفصيلية</h2>
+                <div className="divide-y divide-black/10 border-y border-black/12">
                   {product.specs.map((spec) => (
                     <div
                       key={spec.label}
                       className="grid gap-1 py-3 text-sm sm:grid-cols-[170px_1fr] sm:items-baseline sm:gap-4"
                     >
-                      <span className="font-semibold text-[#dcc7a0]">{spec.label}</span>
-                      <span className="text-[#cabfa6]">{spec.value}</span>
+                      <span className="font-semibold text-[#703428]">{spec.label}</span>
+                      <span className="text-[#5a4d3a]">{spec.value}</span>
                     </div>
                   ))}
                 </div>
@@ -181,14 +181,14 @@ export default async function ProductDetailPage({
                   <WhatsAppIcon className="h-4 w-4" />
                   <span>{isSofa ? 'اطلب عرض سعر عبر واتساب' : 'اطلب عبر واتساب'}</span>
                 </a>
-                <Link href="/contact" className="qr-btn-outline px-6 py-3.5 text-sm">
-                  <CalendarCheck className="h-4 w-4 text-[#d29a8c]" />
+                <Link href="/contact" className="qr-btn-outline qr-btn-outline-light px-6 py-3.5 text-sm">
+                  <CalendarCheck className="h-4 w-4 text-[#9e6c55]" />
                   <span>احجز موعد قياس</span>
                 </Link>
               </div>
 
-              <div className="flex items-start gap-3 border-t border-white/10 pt-4 text-xs leading-relaxed text-[#a99c84]">
-                <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-[#d29a8c]" />
+              <div className="flex items-start gap-3 border-t border-black/10 pt-4 text-xs leading-relaxed text-[#6a5d48]">
+                <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-[#9e6c55]" />
                 <span>
                   {isSofa
                     ? 'أخذ المقاسات وتوصيل كتالوج الأقمشة مجاناً في جميع أحياء الرياض · إمكانية تنسيق الكنب مع الستائر في نفس الموعد.'
@@ -199,19 +199,19 @@ export default async function ProductDetailPage({
           </div>
 
           {/* Related Products */}
-          <section className="mt-16 border-t border-white/10 pt-12">
+          <section className="mt-16 border-t border-black/10 pt-12">
             <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
               <div>
-                <span className="qr-eyebrow">
+                <span className="qr-eyebrow qr-eyebrow-light">
                   {isSofa ? 'قسم الكنب والمجالس' : 'تشكيلة الستائر'}
                 </span>
-                <h2 className="mt-1 text-2xl font-semibold text-[#f3ecdd] sm:text-3xl">
+                <h2 className="mt-1 text-2xl font-semibold text-[#0e1110] sm:text-3xl">
                   {isSofa ? 'موديلات كنب ومجالس أخرى' : 'أنظمة ستائر أخرى قد تهمك'}
                 </h2>
               </div>
               <Link
                 href={isSofa ? '/products#sofas' : '/products'}
-                className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#d29a8c] transition-colors hover:text-[#e6b6a8]"
+                className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#703428] transition-colors hover:text-[#9e6c55]"
               >
                 <span>عرض الكل</span>
                 <ArrowLeft className="h-3.5 w-3.5" />
